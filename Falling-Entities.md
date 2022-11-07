@@ -1,0 +1,1 @@
+In the game there are a number of entities that will be falling from the sky. This page collects all of them and describes what happens should the player catch them
